@@ -1,0 +1,81 @@
+/* Basic styles for the Polls App */
+@import "tailwindcss";
+
+
+@layer components {
+  .btn {
+    @apply block w-full px-5 py-3 border-0 cursor-pointer;
+    border-radius: .5rem;
+
+    &.disabled,
+    &:disabled {
+      @apply cursor-not-allowed bg-gray-300;
+      pointer-events: none;
+    }
+  }
+}
+
+.poll-app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.ans-button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.ans-button:hover {
+  background-color: #f5f5f5;
+}
+
+.ans-button.active {
+  background-color: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.ans-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ans-input-container.active {
+  background-color: #f0f8f0;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #4caf50;
+}
+
+.inline-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.inline-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+.gui-select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+}
+
+.results-container {
+  padding: 20px;
+  text-align: center;
+}

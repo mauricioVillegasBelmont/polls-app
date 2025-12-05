@@ -1,0 +1,346 @@
+{
+  "allowedSegments": ["all"],
+  "endpoint": "./service",
+  "results":{
+    "evaluator": "./default",
+    "component": "default",
+    "template": "./results.html",
+    "content": [
+      {
+        "id":"elementId",
+        "customHtml":"<p>element id clickme {{link}}</p> <p>element button clickme {{button}}</p>",
+        "customData":{
+          "link":{
+            "component": "link",
+            "content": "link observador puto...!!",
+            "props":{
+              "onClick": "clickHandler",
+              "value":"link puto",
+              "href":"#"
+            }
+          },
+          "button":{
+            "component": "button",
+            "content": "click me observador puto...!!",
+            "props":{
+              "onClick": "clickHandler",
+              "value":"button puto"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 1?",
+      "info": "ELIGE LOS QUE APLIQUEN",
+      "shuffle": [1,2],
+      "answers": [
+        {
+          "text": "option a to second_thread",
+          "value": "a",
+          "thread_setter": "second_thread"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d | to step 9",
+          "value": "d",
+          "to_step":10
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "thread": "main",
+      "type": "confirm",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 2?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "thread": "second_thread",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 2?",
+      "info": "thread second_thread",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 3?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 4?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "thread": "second_thread",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 4?",
+      "info": "thread second_thread",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 5?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 6?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 7?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 8?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "thread": "main",
+      "type": "default",
+      "min": 1,
+      "max": 1,
+      "question": "¿question 9?",
+      "info": "thread main",
+      "shuffle": true,
+      "answers": [
+        {
+          "text": "option a",
+          "value": "a"
+        },
+        {
+          "text": "option b",
+          "value": "b"
+        },
+        {
+          "text": "option c",
+          "value": "c"
+        },
+        {
+          "text": "option d",
+          "value": "d"
+        }
+      ]
+    }
+  ]
+}

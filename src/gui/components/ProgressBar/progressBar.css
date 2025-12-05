@@ -1,0 +1,30 @@
+ @reference "tailwindcss";
+
+.progress-bar-container {
+  @apply py-5 px-6;
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  @apply w-full relative overflow-visible;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+}
+.progress-bar>.meter {
+  @apply w-auto absolute top-0 left-0 text-white;
+  --progress: attr(data-progress);
+  background-color: blueviolet;
+  height: 8px;
+  border-radius: 4px;
+  will-change: width;
+  transition: width .25s ease-in-out;
+}
+.progress-bar .meter::after {
+  @apply absolute px-4 py-1.5 rounded-2xl top-0 right-0;
+  content: var(--progress, '0');
+  background-color: crimson;
+  transform: translate(50%,-40%);
+}

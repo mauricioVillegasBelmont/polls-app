@@ -1,0 +1,193 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "allowedSegments": {
+      "type": "array",
+      "items": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "endpoint": {
+      "type": "string"
+    },
+    "results": {
+      "type": "object",
+      "properties": {
+        "evaluator": {
+          "type": "string"
+        },
+        "component": {
+          "type": "string"
+        },
+        "content": {
+          "type": "array",
+          "items": [
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "customHtml": {
+                  "type": "string"
+                },
+                "customData": {
+                  "type": "object",
+                  "properties": {
+                    "a": {
+                      "type": "integer"
+                    },
+                    "b": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "a",
+                    "b"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "customHtml",
+                "customData"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "evaluator",
+        "component",
+        "content"
+      ]
+    },
+    "steps": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "step": {
+              "type": "integer"
+            },
+            "thread": {
+              "type": "string"
+            },
+            "type": {
+              "type": "string"
+            },
+            "min": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            },
+            "question": {
+              "type": "string"
+            },
+            "info": {
+              "type": "string"
+            },
+            "shuffle": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "answers": {
+              "type": "array",
+              "items": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "string"
+                    },
+                    "thread_setter": {
+                      "type": "string"
+                    },
+                    "step_setter": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "value"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "value"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "value"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "text": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text",
+                    "value"
+                  ]
+                }
+              ]
+            }
+          },
+          "required": [
+            "step",
+            "question",
+            "answers"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "allowedSegments",
+    "endpoint",
+    "results",
+    "steps"
+  ]
+}

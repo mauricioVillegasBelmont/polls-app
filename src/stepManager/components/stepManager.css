@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-entrance: entrance .5s ease-in 1;
+  @keyframes entrance {
+    0% {
+      transform: translateX(200%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    100% {
+      transform: translateX(0%);
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+
+  --animate-exit: exit .25s ease-in 1;
+  @keyframes exit {
+    0% {
+      transform: translateX(-100%);
+      opacity: 1;
+      pointer-events: none;
+    }
+
+    100% {
+      transform: translateX(0%);
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
+  --animate-jump: jump .5s ease-in 1;
+  @keyframes jump {
+    0% {
+      transform: translateY(200%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    100% {
+      transform: translateY(0%);
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+}
+
+
+.step-manager {
+  @apply mx-auto;
+  max-width: 420px;
+}
+.question-container{
+  @apply flex flex-col gap-4 pb-5;
+  .h2 {
+    @apply font-bold text-lg lg:text-xl;
+  }
+  .info{
+    @apply text-gray-500 font-light italic text-sm lg:text-base;
+  }
+}
+.answers-container {
+  @apply gap-2.5;
+  &.default{
+    @apply flex flex-col;
+  }
+}
